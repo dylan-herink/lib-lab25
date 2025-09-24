@@ -2,8 +2,9 @@
 
 ```mermaid
 graph LR
-A[square rect, "mccabe"] -- link text, "liblab" --> B((circle, "fellowship"))
-A --> C(round rect)
-B --> D(rhombus)
+A[rhombus] -- link text --> B((oval))
+A --> C(square rect)
+B --> D(triangle)
 C --> D
 ```
+
