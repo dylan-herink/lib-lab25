@@ -9,7 +9,7 @@ C --> D
 ```
 
 ```mermaid
-sequence diagram
+sequenceDiagram
 Sophia ->> Damian: Hello there, Damian.
 Damian ->> Sophia: Good day, Sophia. How goes it?
 Sophia ->> Damian: It goes. How about you?
