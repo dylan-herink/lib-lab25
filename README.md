@@ -8,9 +8,11 @@ B --> D(triangle)
 C --> D
 ```
 
-```
+```mermaid
+sequence diagram
 Sophia ->> Damian: Hello there, Damian.
 Damian ->> Sophia: Good day, Sophia. How goes it?
 Sophia ->> Damian: It goes. How about you?
 Damian ->> Sophia: It goes well.
 ```
+
